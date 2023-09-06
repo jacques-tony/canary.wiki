@@ -1,0 +1,3 @@
+`INSERT INTO `accounts` (`id`, `name`, `password`, `email`, `created`, `rlname`, `location`, `country`, `web_lastlogin`, `web_flags`, `email_hash`, `email_new`, `email_new_time`, `email_code`, `email_next`, `premium_points`, `email_verified`, `key`, `premdays`, `premdays_purchased`, `lastday`, `type`, `coins`, `coins_transferable`, `tournament_coins`, `creation`, `recruiter`, `vote`) VALUES
+(1, 'god', 'c04c203894f01ce477b9c10d20ab25845c7206f8', '@gowwdds', 0, '', '', '', 0, 0, '', '', 0, '', 0, 0, 0, '', 0, 0, 0, 5, 0, 0, 0, 1691183810, 0, 0);
+COMMIT;`
