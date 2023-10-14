@@ -13,3 +13,9 @@ data-otservbr-global\scripts\actions\farmine\oberon_lever.lua
 /home/canary/data-otservbr-global/startup/tables/item.lua
 
 ------
+
+*Drume 
+
+/home/canary/data-otservbr-global\scripts\quests\the_order_of_lion\
+
+----
